@@ -1,0 +1,138 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/metrics/cluster/_supervised.py:69: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+AIM: Build Titanic features and compare leakage-safe selection/PCA pipelines.
+SOURCE: https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv
+Shape: (891, 15) Missing values:
+ survived         0
+pclass           0
+sex              0
+age            177
+sibsp            0
+parch            0
+fare             0
+embarked         2
+class            0
+who              0
+adult_male       0
+deck           688
+embark_town      2
+alive            0
+alone            0
+Numerical: age, fare, sibsp, parch. Categorical: sex, embarked, embark_town, deck.
+Ordinal: pclass/class. Binary: survived, adult_male, alone; sex also has two categories.
+Remove alive (exact target leak), class (pclass duplicate), deck (sparse),
+who/adult_male (redundant sex/age derivatives), and alone (replaced by IsAlone).
+Frequency encoding demonstration uses embark_town; modeling excludes it because
+it duplicates embarked. Correlated engineered numerical features are evaluated by selection.
+LabelEncoder target mapping: {0: 0, 1: 1}
+Training frequency map: {'Southampton': 0.7247191011235955, 'Cherbourg': 0.1952247191011236, 'Queenstown': 0.07724719101123595, 'Unknown': 0.0028089887640449437}
+                   CV_Accuracy     CV_F1    CV_AUC  TestAccuracy    TestF1   TestAUC
+Method                                                                              
+AllFeatures           0.793529  0.722355  0.856615      0.804469  0.728682  0.850329
+Correlation           0.796356  0.726359  0.854180      0.776536  0.692308  0.833729
+SelectKBest_ANOVA     0.796356  0.726359  0.854180      0.776536  0.692308  0.833729
+MutualInformation     0.793568  0.720147  0.853379      0.810056  0.738462  0.837220
+RFE                   0.797764  0.725820  0.856081      0.804469  0.728682  0.849736
+PCA95                 0.799173  0.726944  0.856855      0.810056  0.734375  0.849802
+Selection scores:
+       Feature  AbsCorrelation      ANOVA  MutualInformation  RFE_rank
+     sex_male        0.549171 306.593249           0.154343         1
+         fare        0.275499  58.314907           0.154020         3
+FarePerPerson        0.221981  36.799008           0.146859         2
+       pclass        0.348007  97.835853           0.060769         1
+   FamilySize        0.026967   0.516703           0.053603         1
+        sibsp        0.026115   0.484537           0.024521         1
+      IsAlone        0.215570  34.601859           0.023125         1
+   embarked_S        0.179163  23.546389           0.015773         1
+          age        0.072766   3.779379           0.007066         1
+   embarked_Q        0.031501   0.705233           0.000489         1
+Correlation selected: ['age', 'fare', 'IsAlone', 'FarePerPerson', 'sex_male', 'embarked_Q', 'embarked_S', 'pclass']
+SelectKBest_ANOVA selected: ['age', 'fare', 'IsAlone', 'FarePerPerson', 'sex_male', 'embarked_Q', 'embarked_S', 'pclass']
+MutualInformation selected: ['fare', 'FamilySize', 'IsAlone', 'FarePerPerson', 'sibsp', 'sex_male', 'embarked_S', 'pclass']
+RFE selected: ['age', 'FamilySize', 'IsAlone', 'sibsp', 'sex_male', 'embarked_Q', 'embarked_S', 'pclass']
+CONCLUSION: Best training CV AUC method: PCA95 ; PCA components: 8
+Use training selection scores above to identify informative features. Association is
+not causation. Frequency encodings, imputers, scalers, selectors and PCA learn only
+from each CV training fold; the held-out test set is reserved for final comparisons.

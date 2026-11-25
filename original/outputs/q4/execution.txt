@@ -1,0 +1,23 @@
+AIM: Calculate diagnostic metrics and compare four supervised classifiers.
+Logistic Regression: z=b+w.x; sigmoid(z)=1/(1+exp(-z)); predict positive if p>=0.5.
+The 0.5 decision boundary is z=0. Logistic regression models log-odds linearly.
+Random Forest: bootstrap rows with replacement, fit trees using random feature
+subsets at splits, and aggregate. Hard-label majority voting is the conceptual
+rule; sklearn averages tree class probabilities and takes their argmax.
+Accuracy: (TP+TN)/N = 165/200 = 0.825000 (82.50%)
+Precision: TP/(TP+FP) = 75/95 = 0.789474 (78.95%)
+Recall: TP/(TP+FN) = 75/90 = 0.833333 (83.33%)
+Specificity: TN/(TN+FP) = 90/110 = 0.818182 (81.82%)
+F1: 2TP/(2TP+FP+FN) = 150/185 = 0.810811 (81.08%)
+FPR: FP/(FP+TN) = 20/110 = 0.181818 (18.18%)
+FNR: FN/(FN+TP) = 15/90 = 0.166667 (16.67%)
+                     TrainAccuracy  Accuracy  Precision    Recall        F1   ROC_AUC
+Model                                                                                
+Logistic Regression       0.986813  0.964912   0.975000  0.928571  0.951220  0.996032
+KNN                       0.978022  0.956140   0.974359  0.904762  0.938272  0.982308
+Decision Tree             1.000000  0.929825   0.904762  0.904762  0.904762  0.924603
+Random Forest             1.000000  0.964912   1.000000  0.904762  0.950000  0.994213
+CONCLUSION: Underfitting gives poor training and test performance; overfitting gives
+high training performance but weaker unseen performance. Averaging randomized trees
+reduces variance but does not guarantee freedom from overfitting. Compare the measured
+training/test gap, not training accuracy alone. These are educational, nonclinical results.

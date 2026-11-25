@@ -1,0 +1,39 @@
+AIM: Compare scaling and transformations on the sklearn Wine dataset.
+Data shape: (178, 13) Class counts:
+ target
+0    59
+1    71
+2    48
+Name: count, dtype: int64
+Full-data descriptive summary (not fitted model preprocessing):
+           alcohol  malic_acid         ash  alcalinity_of_ash   magnesium  total_phenols  flavanoids  nonflavanoid_phenols  proanthocyanins  color_intensity         hue  od280/od315_of_diluted_wines      proline
+count  178.000000  178.000000  178.000000         178.000000  178.000000     178.000000  178.000000            178.000000       178.000000       178.000000  178.000000                    178.000000   178.000000
+mean    13.000618    2.336348    2.366517          19.494944   99.741573       2.295112    2.029270              0.361854         1.590899         5.058090    0.957449                      2.611685   746.893258
+std      0.811827    1.117146    0.274344           3.339564   14.282484       0.625851    0.998859              0.124453         0.572359         2.318286    0.228572                      0.709990   314.907474
+min     11.030000    0.740000    1.360000          10.600000   70.000000       0.980000    0.340000              0.130000         0.410000         1.280000    0.480000                      1.270000   278.000000
+25%     12.362500    1.602500    2.210000          17.200000   88.000000       1.742500    1.205000              0.270000         1.250000         3.220000    0.782500                      1.937500   500.500000
+50%     13.050000    1.865000    2.360000          19.500000   98.000000       2.355000    2.135000              0.340000         1.555000         4.690000    0.965000                      2.780000   673.500000
+75%     13.677500    3.082500    2.557500          21.500000  107.000000       2.800000    2.875000              0.437500         1.950000         6.200000    1.120000                      3.170000   985.000000
+max     14.830000    5.800000    3.230000          30.000000  162.000000       3.880000    5.080000              0.660000         3.580000        13.000000    1.710000                      4.000000  1680.000000
+Log-transformed training-selected columns: ['malic_acid', 'magnesium', 'proanthocyanins', 'color_intensity', 'proline']
+             CV_mean    CV_std  TestAccuracy
+Technique                                   
+Original    0.704680  0.038642      0.805556
+MinMax      0.957635  0.026213      1.000000
+Zscore      0.950739  0.035274      0.972222
+MaxAbs      0.950739  0.017118      0.944444
+Robust      0.950739  0.047589      0.972222
+L1          0.732266  0.042495      0.777778
+L2          0.796552  0.057782      0.888889
+Log         0.922414  0.052637      0.972222
+YeoJohnson  0.950739  0.035274      0.972222
+Quantile    0.929557  0.022620      0.861111
+Best by training-only CV (first listed technique breaks exact score ties): MinMax
+Corresponding held-out accuracy: 1.0
+Highest observed test accuracy: 1.0 (descriptive comparison only)
+OBSERVATIONS: MinMax maps training ranges to [0,1]; Zscore centers/scales columns;
+MaxAbs divides by maximum absolute value; Robust uses median/IQR; L1/L2 normalize
+each row, not each feature. Log reduces right skew; Yeo-Johnson also accepts zero
+and negative values; quantile mapping changes marginal distributions nonlinearly.
+CONCLUSION: Choose using training CV. Scaling changes Euclidean neighbor relationships;
+a technique's success on this split is not a universal guarantee.

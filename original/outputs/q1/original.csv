@@ -1,0 +1,9 @@
+Student,Age,Study Hours,Attendance,City,Marks
+S1,19.0,4.0,85.0,Mumbai,75
+S2,20.0,6.0,90.0,Pune,85
+S3,21.0,,75.0,Mumbai,65
+S4,19.0,3.0,,Thane,55
+S5,22.0,8.0,95.0,Pune,92
+S6,20.0,5.0,80.0,Thane,72
+S7,21.0,25.0,88.0,Mumbai,82
+S8,,7.0,92.0,Pune,88

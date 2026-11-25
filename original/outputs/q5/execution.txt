@@ -1,0 +1,174 @@
+AIM: Trace K-means and average-linkage hierarchical clustering on nine customers.
+K-means minimizes WCSS=sum_k sum_(x in cluster k) ||x-mu_k||^2.
+Assignment: argmin_k ||x-mu_k||; update: mu_k=mean(cluster k).
+All distances use the supplied unscaled features; smaller centroid number wins ties.
+
+K-MEANS ITERATION 1: current centroids
+[[ 2.  3.]
+ [ 4.  3.]
+ [10. 12.]]
+         C1        C2        C3  Assigned
+A  0.000000  2.000000 12.041595         1
+B  1.414214  1.414214 10.630146         1
+C  2.000000  0.000000 10.816654         2
+D  5.656854  4.472136  6.403124         2
+E  7.071068  5.830952  5.000000         3
+F  7.211103  5.656854  5.385165         3
+G 12.041595 10.816654  0.000000         3
+H 13.453624 12.206556  1.414214         3
+I 12.806248 11.313708  2.236068         3
+Updated centroids:
+ [[ 2.5  3.5]
+ [ 5.   5. ]
+ [ 9.6 10.2]]
+
+K-MEANS ITERATION 2: current centroids
+[[ 2.5  3.5]
+ [ 5.   5. ]
+ [ 9.6 10.2]]
+         C1        C2        C3  Assigned
+A  0.707107  3.605551 10.469002         1
+B  0.707107  2.236068  9.055385         1
+C  1.581139  2.236068  9.121403         1
+D  4.949747  2.236068  4.816638         2
+E  6.363961  3.605551  3.405877         3
+F  6.519202  3.605551  3.577709         3
+G 11.335784  8.602325  1.843909         3
+H 12.747549 10.000000  3.130495         3
+I 12.103718  9.219544  2.529822         3
+Updated centroids:
+ [[ 3.          3.33333333]
+ [ 6.          7.        ]
+ [ 9.6        10.2       ]]
+
+K-MEANS ITERATION 3: current centroids
+[[ 3.          3.33333333]
+ [ 6.          7.        ]
+ [ 9.6        10.2       ]]
+         C1       C2        C3  Assigned
+A  1.054093 5.656854 10.469002         1
+B  0.666667 4.242641  9.055385         1
+C  1.054093 4.472136  9.121403         1
+D  4.737557 0.000000  4.816638         2
+E  6.146363 1.414214  3.405877         2
+F  6.200358 2.000000  3.577709         2
+G 11.140517 6.403124  1.843909         3
+H 12.547687 7.810250  3.130495         3
+I 11.822765 7.211103  2.529822         3
+Updated centroids:
+ [[ 3.          3.33333333]
+ [ 7.          7.33333333]
+ [11.         12.        ]]
+
+K-MEANS ITERATION 4: current centroids
+[[ 3.          3.33333333]
+ [ 7.          7.33333333]
+ [11.         12.        ]]
+         C1       C2        C3  Assigned
+A  1.054093 6.616478 12.727922         1
+B  0.666667 5.206833 11.313708         1
+C  1.054093 5.270463 11.401754         1
+D  4.737557 1.054093  7.071068         2
+E  6.146363 0.666667  5.656854         2
+F  6.200358 1.054093  5.830952         2
+G 11.140517 5.547772  1.000000         3
+H 12.547687 6.936217  1.000000         3
+I 11.822765 6.200358  1.414214         3
+Updated centroids:
+ [[ 3.          3.33333333]
+ [ 7.          7.33333333]
+ [11.         12.        ]]
+C1: members=['A', 'B', 'C'], centroid=[3.         3.33333333], WCSS=2.66666667
+C2: members=['D', 'E', 'F'], centroid=[7.         7.33333333], WCSS=2.66666667
+C3: members=['G', 'H', 'I'], centroid=[11. 12.], WCSS=4.00000000
+TOTAL WCSS=9.33333333
+sklearn agreement (ARI): 1.0
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 0 (9 clusters)
+         A        B        C       D       E       F        G        H        I
+A  0.00000  1.41421  2.00000 5.65685 7.07107 7.21110 12.04159 13.45362 12.80625
+B  1.41421  0.00000  1.41421 4.24264 5.65685 5.83095 10.63015 12.04159 11.40175
+C  2.00000  1.41421  0.00000 4.47214 5.83095 5.65685 10.81665 12.20656 11.31371
+D  5.65685  4.24264  4.47214 0.00000 1.41421 2.00000  6.40312  7.81025  7.21110
+E  7.07107  5.65685  5.83095 1.41421 0.00000 1.41421  5.00000  6.40312  5.83095
+F  7.21110  5.83095  5.65685 2.00000 1.41421 0.00000  5.38516  6.70820  5.65685
+G 12.04159 10.63015 10.81665 6.40312 5.00000 5.38516  0.00000  1.41421  2.23607
+H 13.45362 12.04159 12.20656 7.81025 6.40312 6.70820  1.41421  0.00000  2.23607
+I 12.80625 11.40175 11.31371 7.21110 5.83095 5.65685  2.23607  2.23607  0.00000
+Merge A + B at distance 1.41421356 -> AB
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 1 (8 clusters)
+         AB        C       D       E       F        G        H        I
+AB  0.00000  1.70711 4.94975 6.36396 6.52103 11.33587 12.74761 12.10400
+C   1.70711  0.00000 4.47214 5.83095 5.65685 10.81665 12.20656 11.31371
+D   4.94975  4.47214 0.00000 1.41421 2.00000  6.40312  7.81025  7.21110
+E   6.36396  5.83095 1.41421 0.00000 1.41421  5.00000  6.40312  5.83095
+F   6.52103  5.65685 2.00000 1.41421 0.00000  5.38516  6.70820  5.65685
+G  11.33587 10.81665 6.40312 5.00000 5.38516  0.00000  1.41421  2.23607
+H  12.74761 12.20656 7.81025 6.40312 6.70820  1.41421  0.00000  2.23607
+I  12.10400 11.31371 7.21110 5.83095 5.65685  2.23607  2.23607  0.00000
+Merge D + E at distance 1.41421356 -> DE
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 2 (7 clusters)
+         AB        C      DE       F        G        H        I
+AB  0.00000  1.70711 5.65685 6.52103 11.33587 12.74761 12.10400
+C   1.70711  0.00000 5.15154 5.65685 10.81665 12.20656 11.31371
+DE  5.65685  5.15154 0.00000 1.70711  5.70156  7.10669  6.52103
+F   6.52103  5.65685 1.70711 0.00000  5.38516  6.70820  5.65685
+G  11.33587 10.81665 5.70156 5.38516  0.00000  1.41421  2.23607
+H  12.74761 12.20656 7.10669 6.70820  1.41421  0.00000  2.23607
+I  12.10400 11.31371 6.52103 5.65685  2.23607  2.23607  0.00000
+Merge G + H at distance 1.41421356 -> GH
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 3 (6 clusters)
+         AB        C      DE       F       GH        I
+AB  0.00000  1.70711 5.65685 6.52103 12.04174 12.10400
+C   1.70711  0.00000 5.15154 5.65685 11.51160 11.31371
+DE  5.65685  5.15154 0.00000 1.70711  6.40412  6.52103
+F   6.52103  5.65685 1.70711 0.00000  6.04668  5.65685
+GH 12.04174 11.51160 6.40412 6.04668  0.00000  2.23607
+I  12.10400 11.31371 6.52103 5.65685  2.23607  0.00000
+Merge AB + C at distance 1.70710678 -> ABC
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 4 (5 clusters)
+         ABC      DE       F       GH        I
+ABC  0.00000 5.48842 6.23297 11.86503 11.84057
+DE   5.48842 0.00000 1.70711  6.40412  6.52103
+F    6.23297 1.70711 0.00000  6.04668  5.65685
+GH  11.86503 6.40412 6.04668  0.00000  2.23607
+I   11.84057 6.52103 5.65685  2.23607  0.00000
+Merge DE + F at distance 1.70710678 -> DEF
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 5 (4 clusters)
+         ABC     DEF       GH        I
+ABC  0.00000 5.73660 11.86503 11.84057
+DEF  5.73660 0.00000  6.28498  6.23297
+GH  11.86503 6.28498  0.00000  2.23607
+I   11.84057 6.23297  2.23607  0.00000
+Merge GH + I at distance 2.23606798 -> GHI
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 6 (3 clusters)
+         ABC     DEF      GHI
+ABC  0.00000 5.73660 11.85688
+DEF  5.73660 0.00000  6.26764
+GHI 11.85688 6.26764  0.00000
+Merge ABC + DEF at distance 5.73660150 -> ABCDEF
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 7 (2 clusters)
+        ABCDEF     GHI
+ABCDEF 0.00000 9.06226
+GHI    9.06226 0.00000
+Merge ABCDEF + GHI at distance 9.06225863 -> ABCDEFGHI
+
+AVERAGE-LINKAGE DISTANCE MATRIX stage 8 (1 clusters)
+           ABCDEFGHI
+ABCDEFGHI    0.00000
+Average linkage D(A,B)=sum_(i in A,j in B) d(i,j)/(|A|*|B|).
+sklearn may choose another merge at exact ties; requested alphabetical trace is above.
+Hierarchy manual vs sklearn ARI: 1.0
+K-means silhouette: 0.7016558320460875
+Manual average-linkage silhouette: 0.7016558320460875
+sklearn average-linkage silhouette: 0.7016558320460875
+CONCLUSION: K=3 yields the three spatial groups. The elbow seeks diminishing WCSS
+improvement; silhouette balances within-cluster cohesion and between-cluster separation.
+Euclidean distances depend on measurement units; scaling can change the clusters.

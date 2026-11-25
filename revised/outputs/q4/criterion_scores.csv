@@ -1,0 +1,4 @@
+Criterion,TrainAccuracy,CVAccuracy
+gini,1.0,0.923076923076923
+entropy,1.0,0.9186813186813186
+log_loss,1.0,0.9186813186813186

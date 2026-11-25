@@ -1,0 +1,29 @@
+AIM: Impute, detect outliers, scale and encode the supplied student data.
+Missing counts before imputation:
+ Student        0
+Age            1
+Study Hours    1
+Attendance     1
+City           0
+Marks          0
+dtype: int64
+Age: mean imputation = 20.285714
+Study Hours: median imputation = 6.000000
+Attendance: mean imputation = 86.428571
+IQR after imputation: Q1=4.75, Q3=7.25, IQR=2.5, fences=(1.0, 11.0)
+Detected outliers:
+   Student  Study Hours
+6      S7         25.0
+Outlier detection is required; the question does not require removing these rows.
+Min-Max: (x-min)/(max-min). Age z-score: (x-mean)/population_std (ddof=0).
+Student       Age  Study Hours  Attendance  Marks  Marks_MinMax  Age_Zscore  City_Mumbai  City_Pune  City_Thane
+     S1 19.000000          4.0   85.000000     75      0.540541   -1.334249            1          0           0
+     S2 20.000000          6.0   90.000000     85      0.810811   -0.296500            0          1           0
+     S3 21.000000          6.0   75.000000     65      0.270270    0.741249            1          0           0
+     S4 19.000000          3.0   86.428571     55      0.000000   -1.334249            0          0           1
+     S5 22.000000          8.0   95.000000     92      1.000000    1.778998            0          1           0
+     S6 20.000000          5.0   80.000000     72      0.459459   -0.296500            0          0           1
+     S7 21.000000         25.0   88.000000     82      0.729730    0.741249            1          0           0
+     S8 20.285714          7.0   92.000000     88      0.891892    0.000000            0          1           0
+CONCLUSION: Imputation retains rows; IQR identifies S7; scaling changes units;
+one-hot encoding avoids imposing an artificial order on cities.

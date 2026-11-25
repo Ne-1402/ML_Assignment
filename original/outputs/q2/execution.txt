@@ -1,0 +1,36 @@
+AIM: Fit advertising expenditure (INR thousands) to product sales.
+Simple: y_hat=b0+b1*x; multiple: y_hat=b0+sum(bj*xj).
+Polynomial degree d: y_hat=b0+b1*x+...+bd*x**d; linear in its coefficients.
+   x    y  x_squared     xy
+10.0 25.0      100.0  250.0
+15.0 35.0      225.0  525.0
+20.0 42.0      400.0  840.0
+25.0 50.0      625.0 1250.0
+30.0 65.0      900.0 1950.0
+35.0 72.0     1225.0 2520.0
+40.0 85.0     1600.0 3400.0
+45.0 92.0     2025.0 4140.0
+n=8; sum_x=220.0; sum_y=466.0; sum_x2=7100.0; sum_xy=14875.0
+b1=(n*sum_xy-sum_x*sum_y)/(n*sum_x2-sum_x**2)=16480.0/8400.0=1.9619047619047618
+b0=(sum_y-b1*sum_x)/n=4.297619047619051
+For INR 50,000, x=50: predicted sales=102.392857 units
+   y  prediction  residual  abs_error  squared_error
+25.0   23.916667  1.083333   1.083333       1.173611
+35.0   33.726190  1.273810   1.273810       1.622591
+42.0   43.535714 -1.535714   1.535714       2.358418
+50.0   53.345238 -3.345238   3.345238      11.190618
+65.0   63.154762  1.845238   1.845238       3.404904
+72.0   72.964286 -0.964286   0.964286       0.929847
+85.0   82.773810  2.226190   2.226190       4.955924
+92.0   92.583333 -0.583333   0.583333       0.340278
+SSE=25.97619048; SST=4067.50000000
+MAE=sum(abs_error)/8=1.60714286
+MSE=SSE/8=3.24702381; RMSE=sqrt(MSE)=1.80195000
+R2=1-SSE/SST=0.99361372 (training fit, not unseen performance)
+Complexity comparison:
+  degree  train_MSE     LOO_MSE
+      1   3.247024    5.140313
+      2   2.886905    8.315980
+      7   0.000002 8636.240316
+CONCLUSION: A high-degree polynomial may memorize training points yet have large
+leave-one-out errors and unstable extrapolation. Eight observations give limited evidence.

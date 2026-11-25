@@ -1,0 +1,15 @@
+Parameter,Value,CVAccuracy
+max_depth,2,0.945054945054945
+max_depth,4,0.9582417582417584
+max_depth,8,0.964835164835165
+max_depth,None,0.964835164835165
+max_features,sqrt,0.964835164835165
+max_features,log2,0.9648351648351647
+max_features,0.5,0.9714285714285715
+max_features,1.0,0.9494505494505494
+min_samples_split,2,0.964835164835165
+min_samples_split,5,0.9604395604395606
+min_samples_split,10,0.956043956043956
+min_samples_leaf,1,0.964835164835165
+min_samples_leaf,2,0.9560439560439562
+min_samples_leaf,4,0.9582417582417582

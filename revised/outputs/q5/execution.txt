@@ -1,0 +1,56 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/ensemble/_forest.py:611: UserWarning: Some inputs do not have OOB scores. This probably means too few trees were used to compute any reliable OOB estimates.
+  warn(
+AIM: Study forest size and regularization, tune a forest and compare with Q4's tree.
+SOURCE: sklearn Breast Cancer Wisconsin Diagnostic. Positive=malignant.
+Shape: (569, 30) Missing: 0
+No imputation or scaling is necessary for this complete numeric tree-based dataset.
+Forest size study (training only):
+  Trees  CVAccuracy    CVStd      OOB  OOBCoverage
+    10    0.949451 0.024670 0.936264     0.997802
+    50    0.960440 0.020382 0.953846     1.000000
+   100    0.964835 0.014579 0.960440     1.000000
+   200    0.962637 0.014906 0.953846     1.000000
+   500    0.962637 0.020382 0.960440     1.000000
+Parameter effects:
+         Parameter Value  CVAccuracy
+        max_depth     2    0.945055
+        max_depth     4    0.958242
+        max_depth     8    0.964835
+        max_depth  None    0.964835
+     max_features  sqrt    0.964835
+     max_features  log2    0.964835
+     max_features   0.5    0.971429
+     max_features   1.0    0.949451
+min_samples_split     2    0.964835
+min_samples_split     5    0.960440
+min_samples_split    10    0.956044
+ min_samples_leaf     1    0.964835
+ min_samples_leaf     2    0.956044
+ min_samples_leaf     4    0.958242
+Forest best parameters: {'n_estimators': 100, 'min_samples_split': 2, 'min_samples_leaf': 4, 'max_features': 'log2', 'max_depth': 4} CV AUC: 0.9889576883384933
+Reproduced Q4 best tree parameters: {'ccp_alpha': 0.005, 'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 4, 'min_samples_split': 10}
+Final matched comparison:
+                TrainAccuracy  CVAccuracy  TrainMinusCV  TestAccuracy  Precision    Recall        F1   ROC_AUC       OOB  FitSeconds  InferenceSeconds  TuningSeconds
+Model                                                                                                                                                               
+Decision Tree        0.98022    0.927473      0.052747      0.938596   1.000000  0.833333  0.909091  0.970734       NaN    0.005820          0.000981       5.895308
+Random Forest        0.98022    0.958242      0.021978      0.947368   0.973684  0.880952  0.925000  0.993056  0.947253    0.145171          0.009409      22.972566
+Top ten forest features:
+ worst concave points    0.144448
+worst area              0.118259
+mean perimeter          0.118005
+worst radius            0.113013
+worst perimeter         0.066609
+mean radius             0.061859
+mean concavity          0.058792
+mean area               0.057612
+mean concave points     0.057558
+area error              0.032560
+OBSERVATIONS: Bootstrap samples leave some training rows out of each tree; their
+out-of-bag predictions estimate accuracy without using the test set. With only ten
+trees some rows may have no OOB votes; inspect OOBCoverage. More trees stabilize the
+ensemble but increase runtime. Depth/leaf constraints control individual-tree capacity;
+max_features trades tree strength against diversity. Impurity importance can favor
+continuous features and distributes importance among correlated predictors.
+CONCLUSION: Compare OOB, CV, test accuracy, train-minus-CV gap and execution time
+in the measured table. CV scores after tuning can be optimistic; the untouched test
+split is the final check. No performance ordering is assumed in advance.

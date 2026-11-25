@@ -1,0 +1,29 @@
+AIM: Compare nearest-neighbor voting with a learned decision tree.
+KNN stores examples, measures Euclidean distance, selects k neighbors and votes.
+Decision trees recursively select feature thresholds that reduce node impurity.
+Distance=sqrt((hours-5)**2+(attendance-70)**2); ties use ascending numeric ID.
+Student  Hours  Attendance  DistanceSquared  Distance Result
+     S8    3.0        70.0              4.0  2.000000   Fail
+     S4    5.0        65.0             25.0  5.000000   Pass
+     S5    6.0        75.0             26.0  5.099020   Pass
+     S3    4.0        60.0            101.0 10.049876   Fail
+     S9    6.0        60.0            101.0 10.049876   Pass
+     S6    7.0        80.0            104.0 10.198039   Pass
+     S2    3.0        55.0            229.0 15.132746   Fail
+     S7    8.0        85.0            234.0 15.297059   Pass
+    S10    4.0        50.0            401.0 20.024984   Fail
+     S1    2.0        45.0            634.0 25.179357   Fail
+k=3: neighbors=[8, 4, 5], Pass votes=2, prediction=Pass
+sklearn unscaled prediction: Pass
+scaled prediction: Pass
+k=5: neighbors=[8, 4, 5, 3, 9], Pass votes=3, prediction=Pass
+sklearn unscaled prediction: Pass
+scaled prediction: Pass
+Parent: Fail=5, Pass=5; H=-2*(0.5*log2(0.5))=1.0; Gini=1-2*0.5**2=0.5
+Hours<=4: n=5, labels=[0, 0, 0, 0, 0], entropy=-0.0
+Hours>4: n=5, labels=[1, 1, 1, 1, 1], entropy=-0.0
+Weighted entropy=(5/10)*-0.0+(5/10)*-0.0=-0.0; gain=1.0
+Tree prediction: Pass
+CONCLUSION: On unscaled data both k values predict Pass; the hours threshold perfectly
+separates this toy dataset. Attendance's larger numeric range can dominate KNN distances.
+These are full-data demonstrations, not held-out estimates of generalization.
